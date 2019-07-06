@@ -11,7 +11,7 @@
 | gardena.0.datapoints.\<garden-id\>.\<device-id\>.abilities.\<id1\>.\<id2\>.properties.duration | 45| Query: min, Answer: s | set duration
 | gardena.0.datapoints.\<garden-id\>.\<device-id\>.abilities.\<id1\>.\<id2\>.properties.state| manual |  | operation mode
 | gardena.0.datapoints.\<garden-id\>.\<device-id\>.abilities.\<id1\>.\<id2\>.properties.valve_id| 2 | | valve number
-| gardena.0.datapoints.\<garden-id\>.\<device-id\>.abilities.\<id1\>.\<id2\>.smart_trigger | true | | send commands to the cloud
+| gardena.0.datapoints.\<garden-id\>.\<device-id\>.abilities.\<id1\>.\<id2\>.smart_trigger | true | | send command to the cloud
 
 
 
