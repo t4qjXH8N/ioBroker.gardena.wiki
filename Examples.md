@@ -4,3 +4,14 @@
 | --------- | ----- | :--: | ------- |
 | gardena.0.datapoints.\<garden-id\>.\<device-id\>.abilities.mower.command.start_override_timer.parameters.duration | 7200 | s |  set duration |
 | gardena.0.datapoints.\<garden-id\>.\<device-id\>.abilities.mower.command.start_override_timer.trigger | true | | send command
+
+### Open valve 2 of smart Irrigation Control for 45 minutes
+| Datapoint | Value | Unit | Comment |
+| --------- | ----- | :--: | ------- |
+| gardena.0.datapoints.\<garden-id\>.\<device-id\>.abilities.\<id1\>.\<id2\>.properties.duration | 2700 | s | set duration
+| gardena.0.datapoints.\<garden-id\>.\<device-id\>.abilities.\<id1\>.\<id2\>.properties.state| manual |  | operation mode
+| gardena.0.datapoints.\<garden-id\>.\<device-id\>.abilities.\<id1\>.\<id2\>.properties.valve_id| 2 | | valve number
+| gardena.0.datapoints.\<garden-id\>.\<device-id\>.abilities.\<id1\>.\<id2\>.smart_trigger | true | | send commands to the cloud
+
+
+
